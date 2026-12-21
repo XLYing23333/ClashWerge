@@ -1,0 +1,38 @@
+# Build outputs & release archives
+build/
+dist/
+*.test
+*.out
+
+# Cached/bundled large core binary (downloaded & SHA256-verified at build time)
+vendor/mihomo/
+
+# Runtime & local state
+.runtime/
+.clashwerge/
+.clashtx/
+.go-cache/
+.env
+.env.*
+
+# Editor / AI / OS files
+.vscode/
+.idea/
+.cursor/
+.claude/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Legacy Python artifacts (in case old tooling is present)
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local validation artifacts
+development/
