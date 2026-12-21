@@ -97,7 +97,16 @@ bash -c 'set -o pipefail; curl -fsSL https://raw.githubusercontent.com/XLYing233
 
 ## 界面预览
 
-> 截图待补充。
+<table>
+  <tr>
+    <td width="50%"><img src="asset/Terminal1.jpg" alt="ClashWerge 仪表盘：实时流量监控与常用连通性诊断" /><br /><sub><b>仪表盘</b> — 实时流量、内核控制与 6 项常用连通性诊断</sub></td>
+    <td width="50%"><img src="asset/Terminal2.jpg" alt="ClashWerge 代理页：用户态系统代理与可选 sudo TUN" /><br /><sub><b>代理</b> — 用户态系统代理设置与按需 TUN 开关</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="asset/Terminal3.jpg" alt="ClashWerge 节点页：内联代理组、模式与延迟排序切换" /><br /><sub><b>节点</b> — 内联代理组/模式切换与延迟测速</sub></td>
+    <td width="50%"><img src="asset/Terminal4.jpg" alt="ClashWerge 规则页：管理 direct.txt 与 proxy.txt" /><br /><sub><b>规则</b> — 热重载 <code>direct.txt</code> 与 <code>proxy.txt</code> 规则预设</sub></td>
+  </tr>
+</table>
 
 ## 项目功能
 

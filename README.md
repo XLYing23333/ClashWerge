@@ -97,7 +97,16 @@ After installing `.deb`, daily `system` mode still runs without `sudo` (`clashwe
 
 ## Preview
 
-> Screenshots coming soon.
+<table>
+  <tr>
+    <td width="50%"><img src="asset/Terminal1.jpg" alt="ClashWerge Dashboard with live traffic monitor and common connectivity check" /><br /><sub><b>Dashboard</b> — live traffic, core control, and 6-target connectivity check</sub></td>
+    <td width="50%"><img src="asset/Terminal2.jpg" alt="ClashWerge Proxy tab with user-mode system proxy and optional sudo TUN" /><br /><sub><b>Proxy</b> — user-mode system proxy settings and optional TUN</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="asset/Terminal3.jpg" alt="ClashWerge Nodes tab with inline group, mode, and latency sort controls" /><br /><sub><b>Nodes</b> — inline group/mode switching and latency testing</sub></td>
+    <td width="50%"><img src="asset/Terminal4.jpg" alt="ClashWerge Rules tab managing direct.txt and proxy.txt entries" /><br /><sub><b>Rules</b> — hot-reloaded <code>direct.txt</code> and <code>proxy.txt</code> presets</sub></td>
+  </tr>
+</table>
 
 ## Features
 
