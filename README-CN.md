@@ -196,6 +196,7 @@ bash scripts/go/build-deb.sh arm64
 ## 致谢
 
 - [Mihomo (MetaCubeX)](https://github.com/MetaCubeX/mihomo) — 代理核心
+- [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) — 设计与工作流参考
 - [Bubble Tea](https://github.com/charmbracelet/bubbletea) — 终端应用框架
 - [Lip Gloss](https://github.com/charmbracelet/lipgloss) — 终端样式与布局
 - [Bubbles](https://github.com/charmbracelet/bubbles) — 终端交互组件

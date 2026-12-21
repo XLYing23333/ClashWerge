@@ -196,6 +196,7 @@ See [docs/RELEASING.md](docs/RELEASING.md) for the full release export and check
 ## Acknowledgements
 
 - [Mihomo (MetaCubeX)](https://github.com/MetaCubeX/mihomo) — Proxy core
+- [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) — Design and workflow reference
 - [Bubble Tea](https://github.com/charmbracelet/bubbletea) — Terminal application framework
 - [Lip Gloss](https://github.com/charmbracelet/lipgloss) — Terminal styling and layout
 - [Bubbles](https://github.com/charmbracelet/bubbles) — TUI components
