@@ -26,6 +26,14 @@
 
 在默认的 **Portable 用户态模式**下，`clashwerge` 全程以普通用户运行、无需 `sudo` 与全局安装，首次启动自动避让同机已占用的本地端口，支持将 `direct.txt` 自动同步到 `NO_PROXY` 与 Fake-IP 排除列表，并提供全屏中英双语（`en/文`）Atom One Dark 终端界面（针对真彩与 SSH 256 色终端均已校准，无蓝底与透明漏底）。需要全局接管路由或系统级开机自启时，仍可通过 `sudo` 按需启用 **TUN 模式**与 `systemd` 服务。
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/XLYing23333/ClashWerge/main/assets/ClashWerge-v1.0.0-Promo-1080p.mp4">
+    <img src="assets/ClashWerge-v1.0.0-Cover.png" alt="观看 ClashWerge v1.0.0 操作演示 · 30 秒 · 1080p" width="880" />
+  </a>
+  <br />
+  <a href="https://raw.githubusercontent.com/XLYing23333/ClashWerge/main/assets/ClashWerge-v1.0.0-Promo-1080p.mp4"><strong>▶ 观看 ClashWerge v1.0.0 操作演示 · 30 秒 · 1080p</strong></a>
+</p>
+
 ## Agent 一键部署提示词
 
 可直接复制下方提示词发给你的 AI Agent（Codex、Claude Code、Antigravity、Cursor 等），让其以非 root 方式逐步完成下载、初始化、订阅配置与连通性验收：
