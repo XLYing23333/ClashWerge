@@ -26,13 +26,7 @@
 
 In its default **Portable User Mode**, `clashwerge` runs entirely as an unprivileged user without `sudo` or global installation, automatically avoids multi-user port conflicts, syncs `direct.txt` into `NO_PROXY` and Fake-IP exclusions, and renders a full-screen bilingual (`EN / 中文`) Atom One Dark TUI tuned for both TrueColor and 256-color SSH terminals. Privileged **TUN mode** and system-wide `systemd` autostart remain available when explicitly invoked with `sudo`.
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/XLYing23333/ClashWerge/main/assets/ClashWerge-v1.0.0-Promo-1080p.mp4">
-    <img src="assets/ClashWerge-v1.0.0-Cover.png" alt="Watch the ClashWerge v1.0.0 demo · 30 seconds · 1080p" width="880" />
-  </a>
-  <br />
-  <a href="https://raw.githubusercontent.com/XLYing23333/ClashWerge/main/assets/ClashWerge-v1.0.0-Promo-1080p.mp4"><strong>▶ Watch the ClashWerge v1.0.0 demo · 30 seconds · 1080p</strong></a>
-</p>
+https://github.com/user-attachments/assets/751e3b2b-cdc4-44ba-9c4d-24fb46985103
 
 ## Quick Start for Agents
 
